@@ -1,7 +1,7 @@
 {
   "name": "zotero-tab-groups",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Edge-style horizontal tab groups for Zotero 7+: named, colored, collapsible tab clusters with drag-and-drop",
   "config": {
     "addonName": "Zotero Tab Groups",
